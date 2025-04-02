@@ -1,0 +1,22 @@
+{
+    "name": "nwidart/seo",
+    "authors": [
+        {
+            "name" : "hello",
+            "email" : "hey@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Seo\\": ""
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "nwidart/comment",
+    "authors": [
+        {
+            "name" : "bang",
+            "email" : "bang@gm.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Comment\\": ""
+        }
+    }
+}

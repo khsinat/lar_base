@@ -1,0 +1,22 @@
+{
+    "name": "nwidart/notification",
+     "authors": [
+        {
+            "name" : "hello",
+            "email" : "hey@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Notification\\": ""
+        }
+    }
+}
